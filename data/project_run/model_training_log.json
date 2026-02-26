@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-02-26T15:53:10.482762",
+  "models": [
+    {
+      "model": "Logistic Regression",
+      "cv_auc_mean": 0.8958,
+      "cv_auc_std": 0.0453,
+      "train_accuracy": 0.8636,
+      "test_accuracy": 0.8689,
+      "train_auc": 0.9303,
+      "test_auc": 0.9632,
+      "test_f1": 0.8667,
+      "overfit_gap": -0.0329
+    },
+    {
+      "model": "Random Forest",
+      "cv_auc_mean": 0.9051,
+      "cv_auc_std": 0.0448,
+      "train_accuracy": 0.8926,
+      "test_accuracy": 0.8689,
+      "train_auc": 0.9651,
+      "test_auc": 0.9459,
+      "test_f1": 0.8667,
+      "overfit_gap": 0.0192
+    },
+    {
+      "model": "Gradient Boosting",
+      "cv_auc_mean": 0.8373,
+      "cv_auc_std": 0.0343,
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.8197,
+      "train_auc": 1.0,
+      "test_auc": 0.9177,
+      "test_f1": 0.8197,
+      "overfit_gap": 0.0823
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "cv_auc_mean": 0.8694,
+      "cv_auc_std": 0.0442,
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.9016,
+      "train_auc": 1.0,
+      "test_auc": 0.9621,
+      "test_f1": 0.8966,
+      "overfit_gap": 0.0379
+    }
+  ],
+  "best_model": "Logistic Regression",
+  "best_auc": 0.9632
+}
